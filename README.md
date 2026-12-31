@@ -1,2 +1,0 @@
-# Mariam-Fatima
-cmit Practice
