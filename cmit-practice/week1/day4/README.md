@@ -72,13 +72,13 @@ The system prompt asked for the same script and no invented facts, but it did no
 
 ## Task 5: Introduction messages
 **1. Bemod (factory attendance and supervision)**
-![Message to Bemod](screenshots/bemod.png)
+![Message to Bemod](cmit-practice/week1/day4/screenshots/Bemod.png)
 
 **2. Scents Heaven (website chatbot)**
-![Message to Scents Heaven](screenshots/scents_heaven.png)
+![Message to Scents Heaven](cmit-practice/week1/day4/screenshots/Scents Haven.png)
 
 **3. Ansaq Perfumes (website chatbot)**
-![Message to Ansaq Perfumes](screenshots/ansaq.png)
+![Message to Ansaq Perfumes](cmit-practice/week1/day4/screenshots/Ansaq Perfume.png)
 
 ## Task 6: Business interview (Bemod)
 **Me:** Hi! I'm an AI graduate from FAST-NUCES, currently working on AI and computer vision solutions. I wanted to discuss an idea that could help Bemod improve factory workforce management.
