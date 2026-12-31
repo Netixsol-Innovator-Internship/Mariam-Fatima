@@ -1,0 +1,171 @@
+﻿model,id,level,temperature,question,answer,time_s,tokens,tokens_per_s,peak_memory_GB,cut_off
+Qwen/Qwen3.5-2B,1,low,0.2,How can a small bakery increase repeat customers without spending much on ads?,"Building a loyal customer base for a small bakery without heavy advertising budgets relies on **exceptional experience, community integration, and strategic word-of-mouth**. In the food industry, trust is the most valuable currency you can spend.
+
+Here is a strategic approach to increasing repeat customers with minimal investment:
+
+### 1. Master the ""First Bite"" Experience
+Customers rarely buy a bakery solely on the menu; they buy on the first visit.
+*   **The ""Signature"" Factor**: Create one or two items that are impossible to find elsewhere. A unique sourdough starter, a specific spice blend for bread, or a seasonal tart that tastes like a memory.
+*   **Sensory Details**: Ensure your bread is warm, the butter is rich, and the atmosphere is cozy. The smell of baking bread is a powerful trigger for cravings.
+*   **The ""No-Pressure"" Service**: Train staff to be approachable but not pushy. Ask, ""What do you think?"" rather than ""Do you want to try this?"" This lowers the barrier to entry.
+
+### 2. Leverage the ""Local Community"" Angle
+Small bakeries thrive in neighborhoods, not just cities. Become the heartbeat of the local community.
+*   **Host Regular Events**: Host weekly ""Baker's Table"" nights, open houses, or weekend baking workshops. These events create a recurring reason for people to visit your shop.
+*   **Partner with Local Businesses**: Cross-promote with nearby cafes, gyms, or schools. For example, offer a discount to gym-goers for their morning coffee if they buy a loaf of bread at your shop.
+*   **Engage Locals**: Create a ""Meet the Baker"" series where you introduce the staff to the community. People love supporting people they know.
+
+### 3. Implement a ""Loyalty Loop"" System
+Instead of a complex app, use simple, low-cost incentives that",21.07,400,19.0,4.17,True
+Qwen/Qwen3.5-2B,1,high,1.2,How can a small bakery increase repeat customers without spending much on ads?,"Building a sustainable small bakery without heavy advertising budgets is all about **high emotional engagement** and **frictionless value**. In the bakery niche, customers often buy from online stores or mass-market options; to win them over with minimal spend, you need to turn fleeting passersby into loyal home cooks.
+
+Here are four strategic strategies tailored to your budget constraints:
+
+### 1. Master the ""Social Proof"" Strategy
+Since you aren't buying ads to get discovered organically, you must let your organic presence do the work. The key is to make your existing location and product lines speak for themselves.
+
+*   **Maximize Local Listings**: Google My Business, Yelp, and 1021 are powerful free tools in 2024. Take high-quality photos of your sourdough, cheesecakes, or cinnamon rolls and upload them as soon as the inventory arrives.
+    *   *Pro Tip*: Include a specific question in your ""Answers"" (like ""Are people bringing children here?""). Bakery traffic spikes differently when there's a kid in the line vs. adults; answering this shows other locals your store is welcoming and well-stocked.
+*   **The ""Door-to-Door"" Digital Hook**: Don't rely solely on foot traffic. Offer a tiny freebie (like a pastry sample) in exchange for capturing their email address immediately after purchase. Use a simple lead magnet for a ""Sunday Tea Special"" or a discount on next week's delivery. This creates a direct line to your loyalty database, which saves you the thousands of dollars ads might cost later.
+
+### 2. Leverage Community & Micro-Influencer Relationships
+Don't try to be a mass-market brand. Instead, become a beloved community hub.
+
+*   **Partner with Micro-Influencers**: Look for local photographers, wedding planners, or coffee shops on Instagram/TikTok that serve 2–500 people a month. A few",20.58,400,19.4,4.17,True
+Qwen/Qwen3.5-2B,5,low,0.2,"Meri kiryana dukaan ki sales kam ho rahi hain, main kya karun?","Kiryana (kirana) dukaan mein sales kam hone ka matlab hai ki aapki dukaan mein **demand (paise ki zarurat)** kam ho rahi hai ya **supply (paise ki kamzori)** ho rahi hai. Iske peeche kuch alag-alag waje ho sakte hain.
+
+Niche diye gaye steps follow karein taaki aapko samajh aaye ki aap kya karna chahenge:
+
+### 1. Market Research Karein (Sabse Pehle)
+Sabse pehle dekhein ki market mein kya chal raha hai.
+*   **Competitors ko dekhein:** Kisi aur kirana dukaan se puchein ki wo kya bech rahe hain aur unki price kitni hai.
+*   **Local Trends dekhein:** Kya aaj kal log zyada **vegetables, pulses, or spices** bech rahe hain? Ya phir **electronics, mobile phones, ya appliances** ki demand badh rahi hai?
+*   **Seasonality:** Kya abhi koi specific season hai jisme log khana khana zyada karte hain (jaise winter mein ghee aur oil, ya summer mein ice cream aur fruits)?
+
+### 2. Inventory Check Karein (Paise ki Zarurat)
+Agar aapka stock kam hai, toh aapko **cash flow** manage karna hoga.
+*   **Dead Stock Check:** Kya aapke paas koi product hai jo log bech rahe hain par wo aapke paas nahi hai?
+*   **Stockout Check:** Kya koi product hai jo log bech rahe hain par aapke paas nahi hai? (Ye sabse bada problem hota hai).
+*   **Price Check",20.99,400,19.1,4.17,True
+Qwen/Qwen3.5-2B,5,high,1.2,"Meri kiryana dukaan ki sales kam ho rahi hain, main kya karun?","Kishank, aapki kirana apani sales par kamai ka shukriya. Lekin sales kam hona ek common problem hai jo roz ki tarah kaam karta hai. Isay solve karein to main aapko kuch practical steps suggest kar sakta hoon.
+
+Sales kam hone ki mukhya raiin ho sakti hain: **Log khud khana ya jaane lagte hain**, **tarah-mohatto se quality kamzor ho rahi hai**, ya **kamid hua shayad kuch kharidne ke samay hai**.
+
+Yahan kuch steps hain jo aap try kar sakte hain:
+
+### 1. Aapki Product Quality Check Karein (Sabse Zaroori)
+Agar aapka kisi waqt khaas cheez kamzor ho gayi, to customers unhein apne kho kar dekhenge.
+*   **Pariwar Ki Khwahesh (Purity/Khwaish):** Check karein ki aapka dal-daal kamzor hai ya nahi. Zyada palan lagti hai ya paani nahi dala hai? Agar aapki khane mein sawd hai, to peshwa dekho ke kahan khana chune hain (kahiya, pani, dahi vs chut) aur quality ki galti ka samjhein taake aap ek din tak unko badshah na karein.
+*   **Packaging:** Agar purani kisan ki nani hai, to pehlu (sachcha) nahi hai. Check karein ki kaise aapne apni khane ko badalta hai. Kabhi-kabhi customers ise ""saddha"" samajhte hain.
+
+### 2. Sales Method aur Marketing Change Karein
+*   **",20.39,400,19.6,4.17,True
+Qwen/Qwen3.5-2B,9,low,0.2,ناراض گاہک کی شکایت کو سنبھالنے کا بہترین طریقہ کیا ہے؟,"ناراض گاہک کی شکایت کو سنبھالنے کا بہترین طریقہ **سردی، دباؤ اور وقت کی کمی** سے بچاؤ ہوتا ہے۔ بہترین رویہ ""صبر"" اور ""شفقت"" پر مبنی ہوتا ہے۔ درج ذیل مراحل کو اپنائیں:
+
+### 1. فوراً اور صافِ واضح بات چیت کریں
+*   **سردی میں جواب نہ دیں:** اگر گاہک پریشان ہے تو فوراً جواب دینے سے پہلے اسے چھوڑ دیں یا کہیں دوسرے جگہ جائیں۔
+*   **صافِ واضح بات کریں:** اسے بتائیں کہ آپ اس کی شکایت کو دیکھ رہے ہیں اور اسے سمجھنا چاہتے ہیں۔
+*   **موضوع واضح کریں:** شکایت کی بنیاد کیا ہے؟ (مثلاً: ٹائمنگ، غلط فہمی، یا سروس کی کیفیت)۔
+
+### 2. گاہک کی جذبات کو سمجھیں (Empathy)
+*   اسے لگائیں کہ آپ اس کی حالت کو سمجھ رہے ہیں۔ جملے استعمال کریں جیسے: *""یہ کام بہت مشکل اور پریشان کن ہے""* یا *""آپ کا احساس بہت بے چینی کا باعث بن رہا ہے""*۔
+*   اس کی دھڑکنوں اور نگرانی کو دیکھ کر اسے لگائیں کہ آپ اس کی مدد کرنے کی کوشش کر رہے ہیں۔
+
+### 3. حل کی کوشش کریں (Solution-Oriented)
+*   **سوال پوچھیں:** اسے پوچھیں کہ اس کے لیے کیا حل ممکن ہے؟ کیا وہ کسی",21.09,400,19.0,4.17,True
+Qwen/Qwen3.5-2B,9,high,1.2,ناراض گاہک کی شکایت کو سنبھالنے کا بہترین طریقہ کیا ہے؟,"ناراض گاہک کی شکایت کو پورا سنبھالنے اور اعتماد کو قوت دینے کے لیے پکڑائی ہونے والے چار طریقوں کو اپنانا بہترین عمل ہے۔ یہ طریقوں کو آپشنل طور پر استعمال کیا جا سکتا ہے اور بہترین نتائج ہوتے ہیں:
+
+### 1. صبر اور دھوکہ دینے سے پورا ہوتے محض اسکرچ کرنے کے ذریعہ اس بات سے دینا کیے جانے کے بجائے ایک اور طریقہ بنائیں جو ایک اور طریقہ بنائیں۔
+اس کے بارے میں ایک اور طریقہ بنا کر اس سے دینا کیے جانے کے بدافہ، اس کے ذریعہ اس بات کو سمجھائیں اور ایک اور طریقہ بنائیں۔ یہ ایک اور طریقہ بنائیں۔
+*   **قانونی اصول:** تمام شکائیات کیسوں میں قانونی اصول کا احترام کرنا ضروری ہے۔
+*   **نئی مہارت:** سلیکشن کمپنیاں اچھے کمپنیاں کی جانب سے پرامن اور بہترین طریقے سے جانا کو بھی سیکھ لیتی ہیں۔
+*   **شکایت:** شکایت کرنے کے بجائے نئے کارنامے کرنے کا انتخاب کرنا، اور یہ بات کہیں، ""آج ہم آپ کے ساتھ کام نہیں کر رہے"" جو ایک اور طریقہ بنائیں، یہ ایک اور طریقہ بنائیں۔ یہ ایک اور طریقہ بنائیں۔
+*   **نتیجہ:** آپ کو کوئی پودا لیا جا سکتا ہے، اور پھر یہ پودا بھی کچھ کچھ کچھ ہوا کی طرح ہوا دے سکتا ہے۔
+
+###",21.31,400,18.8,4.17,True
+Qwen/Qwen3.5-4B,1,low,0.2,How can a small bakery increase repeat customers without spending much on ads?,"Building a loyal customer base for a small bakery without a large advertising budget relies on **relationship marketing** and **operational excellence**. Since you can't compete with big chains on brand awareness, you must compete on *experience*, *community*, and *convenience*.
+
+Here are several actionable strategies to increase repeat customers:
+
+### 1. Master the ""First 5 Minutes"" (The Unboxing Experience)
+In the age of delivery apps, the physical experience of receiving goods is your biggest differentiator.
+*   **Personalized Packaging:** Add a handwritten note with the customer's name (if you have their data) or a seasonal greeting. Even a simple ""Enjoy your morning!"" sticker makes a huge difference.
+*   **The ""Surprise"" Element:** Occasionally include a small free treat, like a free cookie with a purchase over a certain amount, or a small bag of fresh herbs/flowers in the box.
+*   **Branded Merchandise:** Offer branded reusable tote bags or aprons at a low cost. This turns your customers into walking billboards for your brand.
+
+### 2. Implement a Low-Cost Loyalty Program
+Don't just rely on ""buy 10 get 1 free"" which feels transactional. Create an emotional connection.
+*   **Digital Stamps:** Use a simple app or a physical punch card. ""Buy 9 coffees, get the 10th free"" is a classic, but make it feel exclusive.
+*   **Tiered Rewards:** Offer points that unlock special perks, like a free pastry on their birthday or a ""secret menu"" item reserved for top members.
+*   **The ""Birthday"" Rule:** This is non-negotiable. If a customer buys anything, they should get a free item on their birthday. It creates a habit of returning to celebrate.
+
+### 3. Leverage Social Proof and Community
+Instead of paying for ads, let",28.67,400,14.0,8.54,True
+Qwen/Qwen3.5-4B,1,high,1.2,How can a small bakery increase repeat customers without spending much on ads?,"Building a loyal customer base without a big marketing budget relies entirely on **relationship building** and **frictionless experiences**. For a small bakery, your ""product"" is not just baked goods; it's the atmosphere, the service, and the surprise of seeing familiar faces.
+
+Here are several high-impact, low-cost strategies to drive repeat business:
+
+### 1. Master the ""Word-of-Mouth"" Referral
+People trust friends and neighbors more than advertisers. Turn happy customers into brand ambassadors.
+*   **The Trolley List**: Keep a simple paper ""customer list"" (a whiteboard or a notebook) with customer names and specific orders (e.g., ""Mrs. G: Big Cake for Tuesdays,"" ""The Smiths: Always Gluten-Free danishes""). Greet them by name. A personal touch costs pennies but feels incredibly valuable.
+*   **Incentivized Referrals**: Offer a small freebie to existing customers who refer a new friend. For example, *""Tell three friends, and get a free pastry with your next purchase.""* This drives both acquisition for you and immediate repeat behavior from the referrer.
+*   **Leave Honest Reviews**: Give every returning customer a business card or a QR code on a small card specifically asking them to leave a Google Review mentioning something specific they liked (e.g., ""Loved seeing your name here, Maria!"").
+
+### 2. Create Exclusivity and Community
+Give customers a reason to return specifically to *your* shop rather than any local store.
+*   **The Member Card System**: Introduce a ""Golden Ear"" or ""Loaves & Kisses"" card (named for the baker) that rewards points. Every $10 spent = a free mini-muffin. Customers love tangible incentives that force a second visit.
+*   **Closed Captain/Hosted Events**: Host monthly mini-events in your display window, like a ""Bread",31.25,400,12.8,8.54,True
+Qwen/Qwen3.5-4B,5,low,0.2,"Meri kiryana dukaan ki sales kam ho rahi hain, main kya karun?","Kirana dukaan ki sales kam hone ka karan aksar market competition, customer habits, ya product variety mein hota hai. Is situation ko theek karne ke liye aap niche diye gaye practical steps try kar sakte hain:
+
+### 1. **Customer Engagement Badhein (Sabse Zaroori)**
+Zyadatar log aapki dukaan par aate hain lekin khareedne se pehle chhod dete hain.
+*   **Daily Greeting:** Har customer ko khush rehne ke liye ""Namaste"" aur ek chhota sa smile dein.
+*   **Personal Touch:** Agar koi regular customer hai, toh uska naam ya preference yaad rakhein (jaise: ""Bhaiya, aaj aapko ghee chahiye ya butter?"").
+*   **Offer Cards:** Chote offers ka card banayein (e.g., ""Paise kam karke khareedain"" ya ""Free sample"") aur unhe dikhayein.
+
+### 2. **Product Range aur Pricing Check Karein**
+*   **Local Needs:** Aapke area mein log kya khareedte hain? Agar aapke paas wo items nahi hain jo log daily use karte hain, toh unhe stock mein layein.
+*   **Price Comparison:** Aapke paas wahi items hain jo market mein sabse saste hain? Agar haan, toh unhe highlight karein. Agar nahi, toh thoda sa discount ya bundle offer dein.
+*   **Freshness:** Sabse zaroori hai ki aapke paas **fresh fruits, vegetables, aur dairy products** hon. Log fresh cheezon ko prefer karte hain.
+
+### 3. **Display aur Organization**
+*",29.16,400,13.7,8.54,True
+Qwen/Qwen3.5-4B,5,high,1.2,"Meri kiryana dukaan ki sales kam ho rahi hain, main kya karun?","Kiryana (daily needs) store ka sales kam hona ek common masla hai, lekin yeh hal ki j sakta hai agar aap thode strategical taur par sochein. Zyadatar kiryanon ki sales **location, availability, aur customer trust** par depend karti hain.
+
+Yahan kuch practical steps hain jinse aap apni sales improve kar sakte hain:
+
+### 1. **Purane Customers ko Poochein (Follow-up)**
+Kyunki aapka kaafi customer base shayad purana ho, unhein direct contact karein.
+- **Method:** WhatsApp par baar-baar nahi bhejna, balki ek specific message bhejein jaise: *""Bhai ji, main aapko yaad kar raha hoon aur khaas aapke liye aaj 10% alag offer bana kar chu liya hai. Bataiye, aaj koi khas cheez chal rahi hai?""*
+- Isse aap dekhein ke kisi customer mein specific kharidi (buying) requirement hai.
+
+### 2. **Display aur Organization Check Karein**
+Kuch items aage nahi lag gaye honge ya unki patta (packaging) kapron mein gayi hui hogi.
+- **Shelf Management:** Chote aane-vane (condiments, vegetables, oil) ko upar ya khali jagah mein lagane ke bajaye kinari mein (floor level) rakhein kyunki log wahan se zyada chhoti-chooti cheezein lete hain.
+- **Freshness:** Veg aur fruits ko sabse behtareen jagah par rakhein taake dekhne mein hi customer ko khush ho jaye.
+
+### 3. **Community ke Saath Link",28.37,400,14.1,8.54,True
+Qwen/Qwen3.5-4B,9,low,0.2,ناراض گاہک کی شکایت کو سنبھالنے کا بہترین طریقہ کیا ہے؟,"ناراض گاہک کی شکایت کو سنبھالنا کسی بھی کاروبار یا ادارے کے لیے ایک چیلنج ہے، لیکن اگر اسے درست طریقے سے ہاتھ میں لیا جائے تو یہ گاہک کی وفاداری کو بڑھانے کا بہترین موقع بھی بن سکتا ہے۔
+
+یہاں ناراض گاہک کو سنبھالنے کا ایک جامع اور مؤثر طریقہ کار پیش کیا گیا ہے:
+
+### 1. فوری اور پرسکون ردعمل (Immediate & Calm Response)
+جب گاہک ناراض ہو، تو پہلے ردعمل کا وقت نہیں ہوتا۔
+*   **تیزی سے جواب دیں:** شکایت کو جلدی سے نوٹ کریں اور اسے سنجیدگی سے لیں۔ تاخیر ناراضگی کو مزید بڑھا دیتی ہے۔
+*   **عصبانیت کا مقابلہ نہ کریں:** اپنی جگہ پر نہ آئیں۔ اپنی آواز کی سطح کو کم کریں اور پرسکون رہیں۔ اگر آپ بھی عصبانی ہوں گے تو بحث بے فائدہ ہو جائے گی۔
+
+### 2. سننے کا وقت دیں (Listen Actively)
+سب سے اہم قدم یہ ہے کہ گاہک کو محسوس ہو کہ اس کی بات سننے کی جگہ ہے۔
+*   **بغیر متنازع ہو کر سنیں:** گاہک کی بات مکمل طور پر سنیں، اس کے جذبات کو سمجھنے کی کوشش کریں، اور اسے اپنی بات پوری کہنے دیں۔
+*   **تاکید کریں:** جب گاہک بات کرے تو ""جی ہاں""، ""میں سمجھ رہا ہوں""، یا """,28.38,400,14.1,8.54,True
+Qwen/Qwen3.5-4B,9,high,1.2,ناراض گاہک کی شکایت کو سنبھالنے کا بہترین طریقہ کیا ہے؟,"ناراض گاہک کی شکایت کو سنبھالنے کا بہترین طریقہ صرف اس بات کا نہیں ہے کہ گاہک کو سکون حاصل کیا جائے، بلکہ یہ اچھا عمل ہے جو برانڈ کی قیادت کرے اور دوسرے گاہکوں پر بہترین اثر انداز ہو۔
+
+یہاں ایک منطقی اور مؤثر حکمت عملی پیش کی جا رہی ہے جو شکایت کو ایک سرمایہ کاری کے طور پر دیکھنے کی جانب کی طرف متحرک کرتی ہے:
+
+### 1. فوری اور فعال ردعمل (Immediate Acknowledgement)
+صرف اس لیے نہیں انتظار کریں کہ شکایت آپ کو فون کرے یا لکھے۔ اگر آپ کو شکایت مل رہی ہے یا کوئی گاہک ناراض ہے، تو **جلد از جلد ردعمل** دکھائیں۔
+*   **فیصلہ:** فوری رابطہ کریں، چاہے وہ کال، میسجز یا یوٹیوب کامینٹس کی صورت میں ہو۔
+*   **وجہ:** کثرت میں گاہک جیسے ہی ناراحت ہوتے ہیں، ان کے مطلب اس کا مطلب ہے کہ انہوں نے اپنا جوا ضائع کرنے کا حق جیسا نہیں سمجھا۔ آواز لگانا چھوڑنا، محسوس ہوا نہیں کہ آپ سیکھ رہے ہیں۔
+
+### 2. سونے کا اصول: ""سُنیں، نہ گریہ کریں"" (Listen, Don't Argue)
+جیسے ہی گاہک بات شروع کریں، پوری توجہ دیں۔ وہاں ہر ایسا کردار جو آپ کی طرف سے یہ دھیان نہ دیکھتا ہے یا اس سے بھنکتا ہے، اس",28.53,400,14.0,8.54,True
