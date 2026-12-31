@@ -11,7 +11,7 @@ How can my bakery get more repeat customers without spending much on ads?,"To at
 1. Offer a loyalty card giving a free item after 10 purchases to encourage regular visits.
 2. Provide free samples at local markets or mosques to build word-of-mouth trust.
 3. Maintain consistent quality and hygiene, as customers in Pakistan often judge bakeries by their cleanliness and taste.
-These methods rely on community trust rather than paid advertising.",1,the model answered with generic solutions.,2,The model answered with better solution and marketing tactics.
+These methods rely on community trust rather than paid advertising.",1,"Offers generic ideas and ends with a repetitive, unnecessary calculation.",2,"Gives practical, low-cost marketing tactics suited to a local bakery."
 Write a polite message to a cafe that is 15 days late paying our bread invoice.,"Subject: Urgent: Late Payment Notice for Bread Invoice
 
 Dear Cafe Management,
@@ -37,13 +37,13 @@ We are writing to follow up on our bread invoice dated [Date], which is now 15 d
 We value our partnership but must insist on timely payments per our agreement.
 
 Sincerely,
-[Your Bakery Name]",0,The model made assumptions of the payment.,2,the model provides emails with blanks to be filled for the user and ask for related evidance if the payment is already paid.
+[Your Bakery Name]",0,"Assumes an amount of Rs 15,000 and adds an unprompted legal threat.",2,Uses fill-in placeholders and asks for payment proof in case it has been paid.
 A cake costs us Rs 800 to make and we sell it for Rs 1000. What are the profit margin and markup?,"Profit Margin = (Selling Price - Cost) / Selling Price = (1000 - 800) / 1000 = 20%.
 Markup = Selling Price - Cost = Rs 200.
 In Pakistan, profit is calculated on the selling price, not cost. Always check local tax laws for final figures.","- **Profit Margin**: 20% (Calculated as (1000 - 800) / 1000).
 - **Markup**: 25% (Calculated as (1000 - 800) / 800).
 
-Your profit margin is 20%, meaning you keep 20% of the selling price as profit. Your markup is 25%, meaning your cost increased by 25% to reach the selling price. In Pakistan, ensure your pricing aligns with local market rates and consider inflation when setting future prices.",1,the answer is straightforward and concise.,2,the answer is well explained and gives additional related advice to user as well.
+Your profit margin is 20%, meaning you keep 20% of the selling price as profit. Your markup is 25%, meaning your cost increased by 25% to reach the selling price. In Pakistan, ensure your pricing aligns with local market rates and consider inflation when setting future prices.",1,Gets the 20% margin right but gives markup as Rs 200 instead of 25%.,2,"Calculates both figures correctly, explains them and adds pricing advice."
 List three risks of selling cakes online and one way to reduce each.,"Here are three risks and solutions for selling cakes online in Pakistan:
 
 1. **Risk: Food Safety & Hygiene**
@@ -55,10 +55,10 @@ List three risks of selling cakes online and one way to reduce each.,"Here are t
 
 Always verify local food safety laws before operating.","- **Spoilage**: Cakes can spoil quickly. Use insulated packaging and cold packs.
 - **Delivery delays**: Traffic or power cuts cause delays. Offer real-time tracking and flexible delivery windows.
-- **Damage during transit**: Cakes may break or get crushed. Use sturdy boxes with foam inserts and avoid stacking.",2,All answers are correct.,2,All answers are in context.
+- **Damage during transit**: Cakes may break or get crushed. Use sturdy boxes with foam inserts and avoid stacking.",2,"Lists three relevant risks, each with a way to reduce it.",2,"Gives three relevant risks with concise, practical solutions."
 Our bakery website gets about 500 visitors a month but only 10 place an order. What should we check and fix first?,"First, check if your website is mobile-friendly, as most Pakistani customers browse on phones. Second, ensure your product photos are high-quality and clear. Third, verify your checkout process is simple and secure. These steps will likely increase your conversion rate.","- **Trust & Credibility**: Add clear contact details (phone, WhatsApp), physical address, and customer reviews to build trust.
 - **Payment Options**: Ensure easy local payments like JazzCash, EasyPaisa, or COD are prominently displayed.
-- **Mobile Optimization**: Check if your site loads fast and works well on mobile phones, as most Pakistani users browse via mobile.",1,The content is fine but the presentation of text is not efficient enough.,2,The model answered with bullet points and in context.
+- **Mobile Optimization**: Check if your site loads fast and works well on mobile phones, as most Pakistani users browse via mobile.",1,Advice is relevant but presented as a plain paragraph that is harder to scan.,2,Presents relevant checks in clear bullet points.
 What details should our website order form collect for a custom birthday cake so there are no mistakes later?,"To ensure accuracy for a custom birthday cake in Pakistan, your order form must collect:
 
 1.  **Full Address:** Include street number, area, and district (e.g., Karachi, Lahore) for accurate delivery.
@@ -71,8 +71,8 @@ Always check with local authorities for any specific local regulations.","To pre
 *   **Cake Specifications:** Exact cake size (e.g., 6-inch, 8-inch), flavor (e.g., Vanilla, Chocolate), and specific decoration ideas or photos.
 *   **Payment & Terms:** Total cost in Rupees (Rs), payment method (Cash on Delivery or Bank Transfer), and a signature field for order confirmation.
 
-Ensure you mention that final designs are subject to your bakery's approval and that delivery fees may apply based on the location.",2,The model answered with bullet points and in context.,2,The model answered with bullet points and in context.
-How should we pack and dispatch cream cakes by motorbike in summer so they do not melt or get damaged?,"Pack cream cakes in airtight containers with silica gel packs to absorb moisture. Use a cool, shaded transport route to prevent heat buildup. Do not use the motorbike for long distances; instead, use a cooler box with ice packs for short trips. Always check the cake temperature before dispatching.",Use insulated boxes with ice packs to keep cakes cool during summer transport. Wrap each cake individually in plastic wrap and place them in a sturdy cardboard box. Dispatch early in the morning or late evening to avoid peak heat. Ensure the motorbike has a covered delivery box to protect cakes from direct sun.,0,the response is not effective enough for cakes dispatch.,2,The model answered with effective solutions and in context.
+Ensure you mention that final designs are subject to your bakery's approval and that delivery fees may apply based on the location.",2,"Lists relevant details in a clear, structured format.",2,"Lists relevant details in a clear, structured format."
+How should we pack and dispatch cream cakes by motorbike in summer so they do not melt or get damaged?,"Pack cream cakes in airtight containers with silica gel packs to absorb moisture. Use a cool, shaded transport route to prevent heat buildup. Do not use the motorbike for long distances; instead, use a cooler box with ice packs for short trips. Always check the cake temperature before dispatching.",Use insulated boxes with ice packs to keep cakes cool during summer transport. Wrap each cake individually in plastic wrap and place them in a sturdy cardboard box. Dispatch early in the morning or late evening to avoid peak heat. Ensure the motorbike has a covered delivery box to protect cakes from direct sun.,0,"Advice is unclear and contradictory, so it is not practical for dispatch.",2,Gives practical steps for keeping cakes cool and protected in transit.
 Our sponge cakes often turn out dry and sink in the middle. What are the likely causes and how can we fix them?,"Dry sponge cakes in Pakistan are usually caused by overmixing, which develops gluten and makes the cake tough. To fix this, reduce the flour to 100g per 100g flour, add 1 tsp baking powder, and ensure the eggs are at room temperature.
 
 **Key Steps:**
@@ -90,7 +90,7 @@ To fix this:
 - Preheat your oven fully and avoid opening the door for the first 20 minutes.
 - Use fresh flour and ensure proper room temperature ingredients before baking.
 
-Always check your oven temperature with a thermometer to ensure accuracy.",1,The model answered correctly but only the  ,2,The model answered correctly and in context and explain the process of mixing and baking 
+Always check your oven temperature with a thermometer to ensure accuracy.",1,Identifies overmixing but gives a meaningless flour measurement as the fix.,2,Explains likely causes and clear fixes for mixing and baking.
 بیکری کے لیے سوشل میڈیا مارکیٹنگ کیسے شروع کی جائے؟,"Social media marketing for a bakery in Pakistan starts with a free Facebook Page. Create a profile with high-quality photos of your pastries. Post daily updates about new recipes and special offers. Use local hashtags like #PakistaniBakery or #LahoreBakery.
 
 1. Create a Facebook Page and post daily.
@@ -103,7 +103,7 @@ Start small and grow your audience organically.","پاکستان میں بیکر
 2. **محتوا تیار کریں**: اپنی بیکری کی خوبصورت تصاویر اور ویڈیوز شیئر کریں، خاص طور پر نئے کیکز یا بیسکٹس کی۔
 3. **لوکیشن ٹیگنگ**: ہر پوسٹ میں اپنی شہر یا علاقے کی لوکیشن ٹیگ کریں تاکہ مقامی گاہکوں تک پہنچ سکیں۔
 
-یہ بنیادی اقدامات آپ کو مقامی مارکیٹ میں تیزی سے پہنچنے میں مدد دیں گے۔",0,The question was asked in urdu and the model answered in english,2,The model answered correctly and in context 
+یہ بنیادی اقدامات آپ کو مقامی مارکیٹ میں تیزی سے پہنچنے میں مدد دیں گے۔",0,Replies in English to an Urdu question.,2,Answers correctly in Urdu with relevant first steps.
 کیک کے معیار سے ناراض گاہک کی شکایت کو کیسے سنبھالیں؟,"Gahak ki shakayat ko handle karein:
 
 1. **Tasdeeq Karein**: Gahak ke liye khana kaisa tha, kya khana tha, aur kahan khaya.
@@ -112,7 +112,7 @@ Start small and grow your audience organically.","پاکستان میں بیکر
 
 Agar koi bhi khana khana khatam karein, toh khana khana khatam karein.","1. فوری معذرت اور مسئلے کی تحقیق کریں۔
 2. متاثرہ گاہک کو مکمل معاوضہ یا نیا کیک فراہم کریں۔
-3. مستقبل میں معیار کو بہتر بنانے کے لیے رپورٹ جمع کروائیں۔",0,The question was asked in urdu and the model answered in english,1,The bullet points are too concise.
+3. مستقبل میں معیار کو بہتر بنانے کے لیے رپورٹ جمع کروائیں۔",0,"Replies in Roman Urdu instead of Urdu, with repetitive and meaningless text.",1,"Relevant and in Urdu, but too brief to guide the user."
 بیکری میں روزانہ بچ جانے والا مال کم کرنے کے تین طریقے بتائیں۔,"Pakistan's Ministry of Food and Drug Standards regulates food safety. To reduce daily expenses, try these three practical steps:
 
 1. **Reduce Food Waste**: Use leftovers for snacks or feed animals.
@@ -121,14 +121,14 @@ Agar koi bhi khana khana khatam karein, toh khana khana khatam karein.","1. فو
 
 Always check local market prices for accurate calculations.","1. **باقی ماندہ آٹا کا استعمال:** صبح کے بچ جانے والے آٹے کو بعد میں کیک یا پیتھے میں شامل کریں۔
 2. **پیشرفت میں بہتری:** آٹے کو بھورے رنگ کا بنانے کے لیے زیادہ دھوپ یا تازہ آٹا استعمال کریں تاکہ وہ جلدی پک جائے۔
-3. **وقت کا انتظام:** آٹے کو پکوانے کے لیے زیادہ وقت نہ دیں اور آٹے کو ٹھنڈا ہونے کے بعد ہی کٹیں۔",0,The question was asked in urdu and the model answered in english,2,The answers are explained in context.
+3. **وقت کا انتظام:** آٹے کو پکوانے کے لیے زیادہ وقت نہ دیں اور آٹے کو ٹھنڈا ہونے کے بعد ہی کٹیں۔",0,Replies in English to an Urdu question.,2,Answers in Urdu and stays on the topic of reducing leftovers.
 گرمیوں میں بیکری کی اشیاء کو خراب ہونے سے بچانے کے لیے کیسے محفوظ رکھیں؟,Pakistan's Food Safety Act requires all bakery items to be kept at 5°C to 15°C. Store in airtight containers to prevent moisture and pests. Use a thermometer to check temperature regularly.,"گرمیوں میں بیکری کی اشیاء کو محفوظ رکھنے کے لیے درج ذیل اقدامات کریں:
 
 *   **سنگین کھانے کو ٹھنڈا رکھیں:** برتنوں میں ڈال کر فریج میں رکھیں یا ٹھنڈے پانی میں ڈوبائیں۔
 *   **پکوان کو محفوظ کریں:** کچن کاغذ یا پلاسٹک کی تھیلوں میں پکڑ کر رکھیں تاکہ نمی نہ آئے۔
 *   **مہنگی چیزیں فروخت کریں:** اگر ممکن ہو تو دیر سے پکوان نہ بنائیں یا فوری فروخت کریں۔
 
-یہ طریقے پاکستان کی گرمیوں میں بیکری کی اشیاء کو خراب ہونے سے بچانے میں مددگار ثابت ہوتے ہیں۔",0,The question was asked in urdu and the model answered in english,2,The answers are explained in context.
+یہ طریقے پاکستان کی گرمیوں میں بیکری کی اشیاء کو خراب ہونے سے بچانے میں مددگار ثابت ہوتے ہیں۔",0,Replies in English to an Urdu question.,2,Answers in Urdu with storage steps relevant to the question.
 ہماری بیکری کی ویب سائٹ پر گوگل سے زیادہ لوگ لانے کے لیے کیا کرنا چاہیے؟,"Google سے زیادہ لوگ لانے کے لیے آپ کو انڈسٹریل سائٹس پر اپنی بیکری کی ویب سائٹ کو بہتر بنانا چاہیے۔
 
 1. **SEO (Search Engine Optimization):** سائٹ کو پاکستانی لوگوں کے لیے بہتر کریں۔
@@ -140,7 +140,7 @@ Always check local market prices for accurate calculations.","1. **باقی ما
 - ویب سائٹ کو فاسٹ بنائیں اور پاکستانی کلینٹس کے لیے آسان نگار (Urdu/English) فراہم کریں۔
 - فیس بک اور انسٹاگرام پر اشتہارات چلائیں اور گوگل ایڈز سے مقامی علاقوں میں لوگ لائیں۔
 
-یہ طریقے پاکستان میں کامیابی کے لیے بہترین ہیں۔",2,The answers are explained in context.,2,The answers are explained in context.
+یہ طریقے پاکستان میں کامیابی کے لیے بہترین ہیں۔",2,Answers in Urdu with relevant search visibility steps.,2,Answers in Urdu with relevant search visibility steps.
 کاؤنٹر پر آنے والے گاہک کو مزید چیزیں خریدنے پر کیسے آمادہ کریں؟,"To prepare for a customer at the counter in Pakistan:
 
 1. **Greet warmly** and offer a small complimentary item like a free cookie or tea to encourage them to buy more.
@@ -149,7 +149,7 @@ Always check local market prices for accurate calculations.","1. **باقی ما
 
 Always ensure your display is clean and well-lit for better sales.","- خوش آمدید کا گرمی سے استقبال کریں اور گاہک کی پسندیدہ چیزوں کی طرف توجہ دیں۔
 - ""کیا آپ کچھ مزید چیزیں دیکھنا چاہیں گے؟"" جیسے سوال پوچھیں جو ان کی موجودہ خریداری سے متعلق ہو۔
-- چھوٹے پیکٹس یا پروموشنل آفرز پیش کریں جو ان کی بجٹ کے مطابق ہوں۔",0,The question was asked in urdu and the model answered in english,2,The answers are explained in context.
+- چھوٹے پیکٹس یا پروموشنل آفرز پیش کریں جو ان کی بجٹ کے مطابق ہوں۔",0,Replies in English to an Urdu question.,2,Gives relevant upselling suggestions in Urdu.
 "Meri bakery ki sales kam ho rahi hain, main kya karun?","Sales kam hone ka sabse pehla karan ye hai ki aapki pricing strategy sahi nahi hai. Pakistan mein competition zyada hai, isliye aapko competitive rates honi chahiye.
 
 1. **Price Check Karein**: Compare karein ki aapki prices market mein kaise hain.
@@ -161,7 +161,7 @@ Agar aap sahi pricing nahi kar rahe, toh sales badh jayengi.","Sales kam hone ke
 2. Social media par daily photos aur offers share karein taake brand awareness badhe.
 3. Regular customers ke liye loyalty cards ya membership programs shuru karein.
 
-Agar koi specific product bech nahi raha hai, toh uski taste ya price check karein.",2,The answers are explained in context.,2,The answers are explained in context.
+Agar koi specific product bech nahi raha hai, toh uski taste ya price check karein.",2,Answers in Roman Urdu with relevant checks and actions.,2,"Answers in Roman Urdu with relevant, low-cost actions."
 Customer ka cake late deliver hua. Maafi ka chota sa message likh dein.,"Apne customer ko ek simple message bhej sakte hain:
 
 ""Apni cake late aayi hai, hum aapko maaf karte hain. Aapki khushi ke liye shukriya.""
@@ -174,7 +174,7 @@ Note: Pakistan mein delivery delays aksar traffic ya logistics se hote hain. Cus
 
 *   We are checking the issue immediately.
 *   Please accept our sincere apologies.
-*   We hope you enjoy the cake.",0,The answer's grammer and context is not correct in roman urdu.,0,the answer in english compeletly.
+*   We hope you enjoy the cake.",0,Roman Urdu grammar and meaning are incorrect.,0,Replies entirely in English to a Roman Urdu request.
 Nayi bakery branch kholne se pehle kin kharchon aur licences ka hisaab lagana chahiye?,"To open a new bakery branch in Pakistan, you must complete the following steps:
 
 1.  **Business Registration**: Register your business with the local municipality (e.g., Karachi, Lahore, Islamabad) as a ""Food Business"" or ""Restaurant"" under the Food Business Act.
@@ -190,7 +190,7 @@ Always verify current fees with the local municipality, as they may change.","Na
 *   **Kharche:** Rent, renovation, gas connection, electricity, aur initial inventory ke liye.
 *   **Fees:** FBL registration fee Rs 5000 se Rs 10,000 tak ho sakti hai, jo area par depend karti hai.
 
-Sahi fees aur requirements ke liye apne local Food Authority se confirm karein.",0,The model answered in english but the question was asked in roman urdu.,2,The model answered correctly and in context 
+Sahi fees aur requirements ke liye apne local Food Authority se confirm karein.",0,Replies in English to a Roman Urdu question.,2,Covers licences and costs in Roman Urdu and advises confirming fees.
 Website par online order aur advance payment ka system kaise shuru karein?,"Pakistan mein online ordering aur advance payment ke liye aapko **Nagad Pay** ya **Zarin** ke through payment gateway connect karna hoga.
 
 1. **Payment Gateway Setup**: Apne business ke liye **Nagad Pay** ya **Zarin** select karein.
@@ -203,7 +203,7 @@ Note: Pakistan mein **GST** (12%) apply hota hai.","Pakistan mein online order a
 2. **Order Management:** Shopify, WooCommerce, ya custom website banayein jahan orders automate ho jayein aur advance payment confirm ho.
 3. **Legal & Tax:** FBR se NBRN registration lein, sales tax (15%) calculate karein, aur terms & conditions mein advance payment policy clear likhein.
 
-Note: Payment gateway fees usually 2-3% hoti hain. Local banking partners se API integration ke liye contact karein.",1,The model did not answered with real examples and proper ways to ensure payments.,2,The model provided proper examples of payment options and also gave order management website suggestions.
+Note: Payment gateway fees usually 2-3% hoti hain. Local banking partners se API integration ke liye contact karein.",1,"Lacks real, usable payment options and a sound way to secure payments.",2,Suggests payment gateways and order management platforms.
 Eid par bohat zyada orders aate hain. Production aur delivery ko kaise plan karein taake koi order late na ho?,"Eid ka production plan karna mushkil hai kyunki orders aate hi ho jate hain.
 
 1. **Advance Orders:** Sabse pehle 2-3 mahine se orders collect karein taake production time estimate ho sake.
@@ -216,7 +216,7 @@ Pakistan mein production aur delivery ko **Pakistan Revenue Authority (PRA)** ke
 2. **Staffing:** Eid ke din extra staff hire karein ya existing staff ko shift schedule mein badlein. Delivery boys ko bhi extra assign karein taake rush mein kaam ho.
 3. **Communication:** Customers ko delivery time ke baare mein pehle se inform karein. Agar koi order late ho sakta hai, toh unhe message karke sorry batayein.
 
-Is se late orders kam honge aur customer satisfaction barhegi.",2,The answers are explained in context.,2,The answers are explained in context.
+Is se late orders kam honge aur customer satisfaction barhegi.",2,Gives relevant planning steps for production and delivery.,2,"Gives relevant steps on planning, staffing and communication."
 Aik pound chocolate cake ki qeemat tay karte waqt kaun kaun se kharche shamil karne chahiye?,"To calculate the cost of a pound chocolate cake in Pakistan, consider these key steps:
 
 1.  **Base Ingredients**: Flour, sugar, butter, and chocolate are the main costs.
@@ -237,13 +237,4 @@ Aik pound chocolate cake ki qeemat tay karte waqt kaun kaun se kharche shamil ka
 2. **Packaging:** Cake box, wrapper, aur decoration materials ka kharcha.
 3. **Overhead:** Gas, electricity, rent, aur staff salary ka hissa (usually 20-30%).
 
-Example: Agar ingredients Rs 500 hain, packaging Rs 100, aur overhead 25% hai, to total cost = Rs 500 + Rs 100 + (Rs 600 * 0.25) = Rs 750. Final selling price isse 50-100% zyada rakhein.",0,The model answered in english but the question was asked in roman urdu.,2,The model performed the cost breakdown and included all 
-,"You can sell baked goods in Pakistan without a license if you operate as a small-scale business under the Small and Medium Enterprises (SME) Act. However, selling alcohol requires a specific license from the local police station.
-
-1. Check if your business falls under the ""small-scale"" category defined by the Ministry of Commerce.
-2. If selling alcohol, apply for a license at the nearest police station.
-3. Ensure all sales are recorded for tax purposes.
-
-Always verify current local regulations with the local municipality or police department before starting.",Please provide your question or request regarding your bakery business in Pakistan so I can assist you.,0,Qwen3.5-2B gave an irrelevant answer for empty block of question.,2,Qwen3.5-4B prompted the user to provide a proper question.
-,,,,,,
-,,,,,,
+Example: Agar ingredients Rs 500 hain, packaging Rs 100, aur overhead 25% hai, to total cost = Rs 500 + Rs 100 + (Rs 600 * 0.25) = Rs 750. Final selling price isse 50-100% zyada rakhein.",0,Replies in English to a Roman Urdu question.,2,Provides a clear cost breakdown with a worked example.
