@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+data/
+twcs.csv
+*.zip
+clean_full.csv

@@ -1,0 +1,157 @@
+SWAPPED RULE
+FFF..F....FF..F.                                                         [100%]
+=================================== FAILURES ===================================
+___________________________ test_date_day_and_month ____________________________
+
+    def test_date_day_and_month():
+        result = parse_dates(pd.Series([GOOD_DATE]))[0]
+>       assert (result.year, result.month, result.day) == (2017, 10, 31)
+E       assert (nan, nan, nan) == (2017, 10, 31)
+E         
+E         At index 0 diff: nan != 2017
+E         Use -v to get more diff
+
+test_clean.py:16: AssertionError
+___________________________ test_output_date_is_iso ____________________________
+
+self = RangeIndex(start=0, stop=0, step=1), key = 0
+
+    @doc(Index.get_loc)
+    def get_loc(self, key) -> int:
+        if is_integer(key) or (is_float(key) and key.is_integer()):
+            new_key = int(key)
+            try:
+>               return self._range.index(new_key)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               ValueError: 0 is not in range
+
+/usr/local/lib/python3.13/dist-packages/pandas/core/indexes/range.py:413: ValueError
+
+The above exception was the direct cause of the following exception:
+
+    def test_output_date_is_iso():
+>       assert clean(frame())[0].loc[0, 'created_at'] == '2017-10-31T22:10:47Z'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_clean.py:20: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/dist-packages/pandas/core/indexing.py:1183: in __getitem__
+    return self.obj._get_value(*key, takeable=self._takeable)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/dist-packages/pandas/core/frame.py:4221: in _get_value
+    row = self.index.get_loc(index)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = RangeIndex(start=0, stop=0, step=1), key = 0
+
+    @doc(Index.get_loc)
+    def get_loc(self, key) -> int:
+        if is_integer(key) or (is_float(key) and key.is_integer()):
+            new_key = int(key)
+            try:
+                return self._range.index(new_key)
+            except ValueError as err:
+>               raise KeyError(key) from err
+E               KeyError: 0
+
+/usr/local/lib/python3.13/dist-packages/pandas/core/indexes/range.py:415: KeyError
+___________________________ test_duplicates_removed ____________________________
+
+    def test_duplicates_removed():
+        out, report = clean(frame({}, {}))
+>       assert len(out) == 1 and report['removed_duplicate_id'] == 1
+E       assert (0 == 1)
+E        +  where 0 = len(Empty DataFrame\nColumns: [tweet_id, author_id, inbound, created_at, text, response_tweet_id, in_response_to_tweet_id]\nIndex: [])
+
+test_clean.py:25: AssertionError
+__________________________ test_reply_id_stays_whole ___________________________
+
+self = RangeIndex(start=0, stop=0, step=1), key = 0
+
+    @doc(Index.get_loc)
+    def get_loc(self, key) -> int:
+        if is_integer(key) or (is_float(key) and key.is_integer()):
+            new_key = int(key)
+            try:
+>               return self._range.index(new_key)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               ValueError: 0 is not in range
+
+/usr/local/lib/python3.13/dist-packages/pandas/core/indexes/range.py:413: ValueError
+
+The above exception was the direct cause of the following exception:
+
+    def test_reply_id_stays_whole():
+>       assert clean(frame())[0].loc[0, 'in_response_to_tweet_id'] == '3'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_clean.py:38: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/dist-packages/pandas/core/indexing.py:1183: in __getitem__
+    return self.obj._get_value(*key, takeable=self._takeable)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/dist-packages/pandas/core/frame.py:4221: in _get_value
+    row = self.index.get_loc(index)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = RangeIndex(start=0, stop=0, step=1), key = 0
+
+    @doc(Index.get_loc)
+    def get_loc(self, key) -> int:
+        if is_integer(key) or (is_float(key) and key.is_integer()):
+            new_key = int(key)
+            try:
+                return self._range.index(new_key)
+            except ValueError as err:
+>               raise KeyError(key) from err
+E               KeyError: 0
+
+/usr/local/lib/python3.13/dist-packages/pandas/core/indexes/range.py:415: KeyError
+____________________ test_conflicting_id_counted_separately ____________________
+
+    def test_conflicting_id_counted_separately():
+        out, report = clean(frame({}, {}, {'text': 'different'}))
+>       assert len(out) == 1
+E       assert 0 == 1
+E        +  where 0 = len(Empty DataFrame\nColumns: [tweet_id, author_id, inbound, created_at, text, response_tweet_id, in_response_to_tweet_id]\nIndex: [])
+
+test_clean.py:60: AssertionError
+________________ test_customer_ids_replaced_company_names_kept _________________
+
+    def test_customer_ids_replaced_company_names_kept():
+        out, _ = clean(frame({}, {'tweet_id': '2', 'author_id': 'AppleSupport'},
+                             {'tweet_id': '3'}, {'tweet_id': '4', 'author_id': '999'}))
+>       assert list(out['author_id']) == ['C1', 'AppleSupport', 'C1', 'C2']
+E       AssertionError: assert [] == ['C1', 'Apple...', 'C1', 'C2']
+E         
+E         Right contains 4 more items, first extra item: 'C1'
+E         Use -v to get more diff
+
+test_clean.py:68: AssertionError
+____________________ test_sample_keeps_whole_conversations _____________________
+
+    def test_sample_keeps_whole_conversations():
+        rows = [{'tweet_id': str(i), 'in_response_to_tweet_id': str(i - 1) if i % 3 != 1 else None}
+                for i in range(1, 31)]
+        out, _ = clean(frame(*rows))
+        sample = sample_conversations(out, max_rows=10)
+>       assert len(sample) == 9
+E       assert 0 == 9
+E        +  where 0 = len(Empty DataFrame\nColumns: [tweet_id, author_id, inbound, created_at, text, response_tweet_id, in_response_to_tweet_id]\nIndex: [])
+
+test_clean.py:85: AssertionError
+=========================== short test summary info ============================
+FAILED test_clean.py::test_date_day_and_month - assert (nan, nan, nan) == (20...
+FAILED test_clean.py::test_output_date_is_iso - KeyError: 0
+FAILED test_clean.py::test_duplicates_removed - assert (0 == 1)
+FAILED test_clean.py::test_reply_id_stays_whole - KeyError: 0
+FAILED test_clean.py::test_conflicting_id_counted_separately - assert 0 == 1
+FAILED test_clean.py::test_customer_ids_replaced_company_names_kept - Asserti...
+FAILED test_clean.py::test_sample_keeps_whole_conversations - assert 0 == 9
+7 failed, 9 passed in 0.88s
+
+FIXED RULE
+................                                                         [100%]
+16 passed in 0.50s
