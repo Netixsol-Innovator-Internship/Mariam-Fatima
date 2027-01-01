@@ -1,0 +1,7 @@
+model,language,avg_seconds,avg_tokens,avg_tok_per_s,language_matches,questions,retries
+2B,English,6.28,91.29,16.71,7,7,0
+2B,Roman Urdu,7.82,130.86,17.52,7,7,0
+2B,Urdu,11.24,156.5,15.37,6,6,0
+4B,English,7.81,106.43,13.62,7,7,0
+4B,Roman Urdu,10.08,139.0,13.82,7,7,0
+4B,Urdu,11.85,160.67,13.5,6,6,0

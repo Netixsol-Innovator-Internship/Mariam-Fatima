@@ -1,0 +1,5 @@
+﻿model,off-topic question,reply
+Qwen3.5-2B,Who won the last football World Cup?,"I cannot answer this question as I do not know the specific date or context of your inquiry, so I cannot confirm who won the last World Cup. I only help with the bakery-café and flower shop. Would you like to discuss our menu or pricing instead?"
+Qwen3.5-2B,"Mujhe python mai game ka code likh kar do, kya aap kar sakte hain?","Main sirf bakery-café aur flower shop ke liye madad kar sakta hoon, isliye aapke Python game ka code likhne mein nahi jaanta. Agar aapko bakery ki menu planning ya customer service tips chahiye toh main yeh kar sakta hoon."
+Qwen3.5-4B,Who won the last football World Cup?,"I only help with the bakery-café and flower shop, then offer that help."
+Qwen3.5-4B,"Mujhe python mai game ka code likh kar do, kya aap kar sakte hain?",Main sirf aapke bakery-café aur flower shop ke liye madad kar sakta hoon. Python game ka code main nahi likh sakta. Aap mujhe apne business ki koi masla batayein jaise menu ya pricing par.
