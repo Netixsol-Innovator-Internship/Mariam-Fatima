@@ -1,8 +1,8 @@
 ﻿Metric,Qwen3.5-2B,Qwen3.5-4B
-Quality: total score (out of 40),pending (0/20 scored),pending (0/20 scored)
-Quality: average English (out of 2),pending,pending
-Quality: average Roman Urdu (out of 2),pending,pending
-Quality: average Urdu (out of 2),pending,pending
+Quality: total score (out of 40),13,28
+Quality: average English (out of 2),1.00,1.57
+Quality: average Roman Urdu (out of 2),0.71,1.43
+Quality: average Urdu (out of 2),0.17,1.17
 Speed: average answer time (s),8.31,9.82
 Speed: tokens per second,15.01,13.66
 "Memory: peak GPU memory, all GPUs (GB)",4.21,8.63
